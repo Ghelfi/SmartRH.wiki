@@ -9,3 +9,5 @@ Tasks to implement :
 * Implement Login
 * Implement Basic extraction algorithm
 * Finalize display for the search and upload tabs
+* Split configuration file
+* Implement argparser
