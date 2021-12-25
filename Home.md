@@ -6,7 +6,7 @@ Tasks to implement :
 * Change the algorithm insert from default value to current algoirthm with and Algorithm class
 * Implement Logger
 * Implement Celery workers
-* Implement Login
+* ~~Implement Login~~
 * Implement Basic extraction algorithm
 * Finalize display for the search and upload tabs
 * Split configuration file
